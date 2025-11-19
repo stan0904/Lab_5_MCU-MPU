@@ -1,0 +1,10 @@
+08:46:16 **** Incremental Build of configuration Debug for project Lab_5 ****
+make -j16 all 
+arm-none-eabi-size   Lab_5.elf 
+   text	   data	    bss	    dec	    hex	filename
+  13964	    120	   1792	  15876	   3e04	Lab_5.elf
+Finished building: default.size.stdout
+ 
+
+08:46:16 Build Finished. 0 errors, 0 warnings. (took 230ms)
+
